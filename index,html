@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SnarkyType — We Know What You Did</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    :root {
+      --bg: #0f0f14;
+      --card: #181825;
+      --accent: #ff4d6d;
+      --accent-soft: #ffb3c1;
+      --text: #eaeaf0;
+      --muted: #9fa0b5;
+      --green: #3ddc97;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top, #1b1b2d, var(--bg));
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 4rem 1.5rem 3rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      margin: 0;
+      color: var(--accent);
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      max-width: 720px;
+      margin: 1.2rem auto 0;
+      color: var(--muted);
+      font-size: 1.15rem;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.45rem 1rem;
+      border-radius: 999px;
+      background: rgba(255, 77, 109, 0.15);
+      color: var(--accent-soft);
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+
+    main {
+      padding: 2rem 1.5rem 4rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      margin-top: 3.2rem;
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+      color: var(--accent-soft);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: linear-gradient(180deg, #1b1b2a, var(--card));
+      border-radius: 16px;
+      padding: 1.3rem;
+      border: 1px solid rgba(255,255,255,0.05);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      color: var(--green);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .card p {
+      margin: 0.7rem 0 0;
+      font-size: 1.02rem;
+    }
+
+    /* Meme blocks */
+    .meme {
+      position: relative;
+      height: 220px;
+      border-radius: 18px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #2a2a40, #1c1c2e);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .meme::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        repeating-linear-gradient(
+          45deg,
+          rgba(255,255,255,0.04),
+          rgba(255,255,255,0.04) 10px,
+          transparent 10px,
+          transparent 20px
+        );
+      opacity: 0.45;
+    }
+
+    .meme-text {
+      position: relative;
+      height: 100%;
+      padding: 1.2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .meme-text .top {
+      font-size: 1.2rem;
+    }
+
+    .meme-text .bottom {
+      font-size: 1.45rem;
+      color: var(--accent);
+      text-align: right;
+    }
+
+    footer {
+      padding: 2rem 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+
+    footer span {
+      color: var(--accent-soft);
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SnarkyType</h1>
+    <p>
+      Yeah… this page is for <strong>you</strong>.  
+      You didn’t break the record — you broke the vibe.
+    </p>
+    <div class="badge">🚨 Cheating Detected 🚨</div>
+  </header>
+
+  <main>
+    <h2>So Let’s Talk About It</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">Be Honest</span>
+        <p>
+          You know you cheated.  
+          You didn’t “optimize,” you didn’t “lock in.”  
+          You cheated.
+        </p>
+      </div>
+      <div class="card">
+        <span class="tag">Keyboard Therapy</span>
+        <p>
+          It was just you, the keys, and a dream —  
+          and somehow you still needed help.
+        </p>
+      </div>
+      <div class="card">
+        <span class="tag">Skill Check</span>
+        <p>
+          That score looks cool for about three seconds.  
+          Then reality loads in.
+        </p>
+      </div>
+      <div class="card">
+        <span class="tag">Deep Thoughts</span>
+        <p>
+          If you have to fake it on a typing test…  
+          maybe just practice?
+        </p>
+      </div>
+    </div>
+
+    <h2>🖼️ You, As Memes</h2>
+    <div class="grid">
+      <div class="meme">
+        <div class="meme-text">
+          <div class="top">YOU CLICKED PASTE</div>
+          <div class="bottom">AND EXPECTED GLORY</div>
+        </div>
+      </div>
+
+      <div class="meme">
+        <div class="meme-text">
+          <div class="top">WHEN THE SCORE HITS</div>
+          <div class="bottom">BUT YOU KNOW IT’S FAKE</div>
+        </div>
+      </div>
+
+      <div class="meme">
+        <div class="meme-text">
+          <div class="top">TYPING TEST WON</div>
+          <div class="bottom">SELF RESPECT LOST</div>
+        </div>
+      </div>
+    </div>
+
+    <h2>Here’s Your Way Out</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">Option A</span>
+        <p>
+          Take the L.  
+          Close the script.  
+          Try again like a normal human.
+        </p>
+      </div>
+      <div class="card">
+        <span class="tag">Option B</span>
+        <p>
+          Practice for a week and come back faster —
+          for real this time.
+        </p>
+      </div>
+      <div class="card">
+        <span class="tag">Secret Truth</span>
+        <p>
+          Actually improving feels way better
+          than whatever this was.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>
+      SnarkyType sees you.  
+      Come back legit. We’ll know.
+    </p>
+  </footer>
+</body>
+</html>
